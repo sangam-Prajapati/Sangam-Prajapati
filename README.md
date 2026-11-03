@@ -1,28 +1,15 @@
-# Hi there, I'm Sangam Prajapati 👋
+# Hi, I'm Sangam Prajapati
 
-I am a passionate developer, data enthusiast, and digital creator. I am actively honing my skills in software development and data analytics, preparing for corporate technical assessments like the TCS NQT, and building hands-on applications. 
+I'm a developer building practical web experiences, browser tools, and data dashboards. I learn by taking projects from an idea to a working, documented result.
 
-### 🚀 What I'm currently working on
+## Featured projects
 
-*   **Mobile Development:** Building cross-platform mobile applications using **React Native** and the **Expo** framework (e.g., *MyNewApp*).
-*   **Web & Backend:** Deploying responsive front-end sites like the *Ember and Clay Website*, and managing server-side environments and package structures with **Node.js** (e.g., *Soundwave*).
-*   **Data Science & Analytics:** Expanding my analytical toolkit by mastering **SQL**, **Python (Pandas)**, **Excel**, and visualization platforms like **Power BI / Tableau**.
-*   **Digital Content Creation:** Researching, scripting, and producing visually rich educational content for international audiences, ranging from hyper-realistic 3D medical animations to financial literacy documentaries.
+- [SangamFlow Connector](https://github.com/sangam-Prajapati/antigravity-flow-connector) — a Chrome extension and local MCP server that connects compatible AI clients to Google Flow.
+- [Ember & Clay](https://github.com/sangam-Prajapati/ember-and-clay-website) — a responsive restaurant website demo, [live on GitHub Pages](https://sangam-prajapati.github.io/ember-and-clay-website/).
+- [Mobile Sales Dashboard](https://github.com/sangam-Prajapati/PowerBI-Mobile-Sales-Dashboard) — a Power BI dashboard preview exploring mobile sales metrics.
 
-### 🛠️ Tech Stack & Tools
+## Tools I use
 
-*   **Languages:** HTML, CSS, JavaScript, Python, SQL
-*   **Frameworks & Libraries:** React Native, Node.js
-*   **Data Tools:** Excel, Power BI, Tableau, Pandas
-*   **Workflow & Environments:** Git, GitHub Pages, Windows CLI, npm
+JavaScript · HTML · CSS · Astro · TypeScript · Tailwind CSS · Power BI · DAX · Git
 
-### 🌱 Currently Learning
-*   Advanced algorithmic problem-solving and reasoning techniques.
-*   Data cleaning and complex SQL joins for real-world datasets.
-*   Optimizing high-RPM digital content niches and retention metrics.
-
-### 📫 Let's Connect!
-*(Add your LinkedIn, email, or portfolio links here)*
-
----
-⭐️ *Always building, learning, and rendering new ideas.*
+I'm continuing to build and improve projects in software development and data analytics. Each repository README describes what is currently included and how to try it.
